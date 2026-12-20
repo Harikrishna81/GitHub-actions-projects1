@@ -1,0 +1,12 @@
+name: frist-workflow
+on: workflow_dispatch
+jobs:
+    first-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: PRINT GREETINGS
+              run: echo "hello world"
+            - name: print goodbyes
+              run: |
+                echo "this is my ffirst github actions project"
+                echo "workflow excuted successfully"
